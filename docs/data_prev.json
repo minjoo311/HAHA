@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-11-30T03:15:11.893406+00:00",
+  "updated_at": "2026-12-01T10:31:10.018865+00:00",
   "items": [
     {
       "name": "USD/KRW",
       "group": "fx",
       "ticker": "USD/KRW",
-      "value": 1334.15883,
-      "date": "2026-11-30",
+      "value": 1326.23957,
+      "date": "2026-12-01",
       "ok": true
     },
     {
       "name": "USD/JPY",
       "group": "fx",
       "ticker": "USD/JPY",
-      "value": 159.47779,
-      "date": "2026-11-30",
+      "value": 159.75318,
+      "date": "2026-12-01",
       "ok": true
     },
     {
       "name": "EUR/USD",
       "group": "fx",
       "ticker": "EUR/USD",
-      "value": 1.09166,
-      "date": "2026-11-30",
+      "value": 1.09226,
+      "date": "2026-12-01",
       "ok": true
     },
     {
@@ -77,8 +77,8 @@
       "name": "금 (Gold)",
       "group": "commodity",
       "ticker": "XAU/USD",
-      "value": 3668.16875,
-      "date": "2026-11-30",
+      "value": 3652.35985,
+      "date": "2026-12-01",
       "ok": true
     },
     {
@@ -133,8 +133,8 @@
       "name": "비트코인",
       "group": "crypto",
       "ticker": "BTC/USD",
-      "value": 60455.01,
-      "date": "2026-11-30",
+      "value": 61086.4,
+      "date": "2026-12-01",
       "ok": true
     },
     {
